@@ -7,7 +7,6 @@
 //       Text('Average: …'), SizedBox(height: 16),
 //       Expanded > LayoutBuilder > (width > 600 ? Row : Column) of ResultCard
 import 'package:flutter/material.dart';
-
 import 'grade.dart';
 
 void main() => runApp(const GradeApp());

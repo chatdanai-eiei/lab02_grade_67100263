@@ -1,9 +1,8 @@
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lab02_grade/grade.dart';
 
-// Unit tests for lib/grade.dart. They run on the PC, no device needed.
-// Each group is skipped until you finish its step: delete the `skip:` part of
-// a group when the TODO it names is done, then run `flutter test`.
+// Unit tests for lib/grade.dart.
 void main() {
   group('gradeFor (Step 1)', () {
     test('normal: 85 gives A', () {
@@ -38,11 +37,15 @@ void main() {
       expect(() => gradeFor(-1), throwsRangeError);
       expect(() => gradeFor(100.5), throwsRangeError);
     });
-  }, skip: 'TODO(Step 1): remove this skip when gradeFor() is written');
+  });
 
   group('Student and average (Step 2)', () {
     test('displayName is the nickname when there is one', () {
-      const s = Student(name: 'Somchai Jaidee', nickname: 'Chai', score: 79.5);
+      const s = Student(
+        name: 'Somchai Jaidee',
+        nickname: 'Chai',
+        score: 79.5,
+      );
       expect(s.displayName, 'Chai');
       expect(s.grade, 'B+');
     });
@@ -59,5 +62,5 @@ void main() {
       expect(average([a, b]), 75);
       expect(average([]), 0);
     });
-  }, skip: 'TODO(Step 2): remove this skip when Student and average() are written');
+  });
 }
